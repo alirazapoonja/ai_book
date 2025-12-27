@@ -2,7 +2,9 @@
 sidebar_position: 2
 ---
 
-# Create a Document
+# Embodied Intelligence
+
+This module covers the perception–decision–action loop, and the role of sensors, actuators, and feedback in embodied intelligence.
 
 Documents are **groups of pages** connected through:
 
