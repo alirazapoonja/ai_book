@@ -9,6 +9,12 @@ const config: Config = {
   tagline: 'Physical AI and Humanoid Robotics',
   favicon: 'img/favicon.ico',
 
+ // Set the production url of your site here
+  url: 'https://ai-book-livid.vercel.app/',
+  // Set the /<baseUrl>/ pathname under which your site is served
+  // For GitHub pages deployment, it is often '/<projectName>/'
+  baseUrl: '/',
+  
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
@@ -30,9 +36,9 @@ const config: Config = {
   // Even if you don't use internationalization, you can use this field to set
   // useful metadata like html lang. For example, if your site is Chinese, you
   // may want to replace "en" with "zh-Hans".
-  i18n: {
+   i18n: {
     defaultLocale: 'en',
-    locales: ['en'],
+    locales: ['en', 'ur'], // Added Urdu locale
   },
 
   presets: [
