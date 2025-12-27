@@ -2,7 +2,9 @@
 sidebar_position: 5
 ---
 
-# Deploy your site
+# Sensors & Actuators
+
+Sensors and actuators are the fundamental components that enable robots to perceive their environment and interact with it. Sensors provide robots with information about the world, while actuators allow robots to perform physical actions. This chapter will explore various types of sensors and actuators commonly used in robotics.
 
 Docusaurus is a **static-site-generator** (also called **[Jamstack](https://jamstack.org/)**).
 
