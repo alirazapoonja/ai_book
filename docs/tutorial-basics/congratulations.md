@@ -2,7 +2,9 @@
 sidebar_position: 6
 ---
 
-# Congratulations!
+# Conclusion
+
+This section provides key takeaways from the book and discusses future directions of Physical AI and Humanoid Robotics.
 
 You have just learned the **basics of Docusaurus** and made some changes to the **initial template**.
 
