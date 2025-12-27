@@ -2,15 +2,21 @@
 sidebar_position: 1
 ---
 
-# Tutorial Intro
+# Introduction to Physical AI and Humanoid Robotics
 
-Let's discover **Docusaurus in less than 5 minutes**.
+**Welcome to the Future of Intelligence**.
 
-## Getting Started
+Welcome to "Physical AI and Humanoid Robotics," an open-source textbook dedicated to exploring the dynamic and rapidly evolving field where intelligent software meets the physical world. This book is designed for students, researchers, and practitioners who are passionate about building the next generation of intelligent systems that can perceive, reason, and act in our physical environment.
+
+## What is Physical AI?
+
+While traditional AI has largely existed in the digital realm—analyzing data, playing games, and processing language—**Physical AI** is the branch of artificial intelligence focused on creating systems that can intelligently interact with their physical surroundings. It is the science and engineering of building embodied agents that are not just "smart," but are also physically capable.
 
 Get started by **creating a new site**.
 
-Or **try Docusaurus immediately** with **[docusaurus.new](https://docusaurus.new)**.
+This involves a deep integration of:
+
+**Perception** with **[docusaurus.new](https://docusaurus.new)**.
 
 ### What you'll need
 
