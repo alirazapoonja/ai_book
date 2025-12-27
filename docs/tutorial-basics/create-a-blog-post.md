@@ -2,7 +2,9 @@
 sidebar_position: 3
 ---
 
-# Create a Blog Post
+# Humanoid Robotics Overview
+
+This module provides an overview of the anatomy of humanoid robots and the distinction between hardware and software stacks.
 
 Docusaurus creates a **page for each blog post**, but also a **blog index page**, a **tag system**, an **RSS** feed...
 
