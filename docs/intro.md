@@ -20,30 +20,30 @@ This involves a deep integration of:
 
 **Actuation:** Translating digital decisions into physical motion through motors, joints, and grippers.
 
-The core of Physical AI is the *perception–decision–action loop,* a continuous cycle of sensing the environment, making a decision, and executing a physical response, which in turn changes the environment and provides new sensory input.
+The core of Physical AI is the **perception–decision–action loop,** a continuous cycle of sensing the environment, making a decision, and executing a physical response, which in turn changes the environment and provides new sensory input.
 
-##The Rise of Humanoid Robotics
+# The Rise of Humanoid Robotics
 
-Among the most ambitious and compelling goals of Physical AI is the development of *humanoid robots*. These are robots designed to mimic the human form, enabling them to navigate human-centric environments and use tools designed for humans. This textbook places a special emphasis on humanoids because they represent the ultimate integration challenge, requiring sophisticated solutions for:
+Among the most ambitious and compelling goals of Physical AI is the development of **humanoid robots**. These are robots designed to mimic the human form, enabling them to navigate human-centric environments and use tools designed for humans. This textbook places a special emphasis on humanoids because they represent the ultimate integration challenge, requiring sophisticated solutions for:
 
-*Bipedal Locomotion:* The complex dynamics of walking, running, and maintaining balance on two legs.
+**Bipedal Locomotion:** The complex dynamics of walking, running, and maintaining balance on two legs.
 
-*Dexterous Manipulation:* The fine motor skills required to grasp and manipulate a wide variety of objects.
+**Dexterous Manipulation:** The fine motor skills required to grasp and manipulate a wide variety of objects.
 
-*Human-Robot Interaction:* The ability to safely and intuitively collaborate with humans.
+**Human-Robot Interaction:** The ability to safely and intuitively collaborate with humans.
 
-##What You Will Learn in This Book
+# What You Will Learn in This Book
 This textbook provides a comprehensive, project-based learning journey that bridges theory and practice. We will guide you through:
 
-1. *Foundations:* Core concepts of embodied intelligence, kinematics, dynamics, and control systems.
+1. **Foundations:** Core concepts of embodied intelligence, kinematics, dynamics, and control systems.
 
-2. *Perception:* How robots "see" and "feel" the world using modern sensors and computer vision techniques.
+2. **Perception:** How robots "see" and "feel" the world using modern sensors and computer vision techniques.
 
-3. *Learning:* The application of machine learning, from supervised learning for object detection to reinforcement learning for complex control tasks.
+3. **Learning:** The application of machine learning, from supervised learning for object detection to reinforcement learning for complex control tasks.
 
-4. *Simulation:* How to use industry-standard simulators like Gazebo and Isaac Sim to test and train your robotic systems.
+4. **Simulation:** How to use industry-standard simulators like Gazebo and Isaac Sim to test and train your robotic systems.
 
-5. *System Integration:* The practical art of bringing hardware and software together using frameworks like ROS2.
+5. **System Integration:** The practical art of bringing hardware and software together using frameworks like ROS2.
 
 Our goal is to equip you not just with theoretical knowledge, but with the hands-on skills needed to design, build, and program your own intelligent robotic systems.
 
