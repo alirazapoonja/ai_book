@@ -2,7 +2,9 @@
 sidebar_position: 1
 ---
 
-# Manage Docs Versions
+# Learning and Intelligence in Robots
+
+Machine learning, reinforcement learning, and imitation learning in robotics. 
 
 Docusaurus can manage multiple versions of your docs.
 
