@@ -1,8 +1,8 @@
 {
-  "label": "Tutorial - Basics",
+  "label": "Chapter 1: Foundations of Physical AI",
   "position": 2,
   "link": {
     "type": "generated-index",
-    "description": "5 minutes to learn the most important Docusaurus concepts."
+    "description": "Core concepts, embodied intelligence, and humanoid robotics overview."
   }
 }
