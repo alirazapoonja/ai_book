@@ -2,7 +2,7 @@
 sidebar_position: 1
 ---
 
-# Create a Page
+# Introduction to Robotics
 
 Add **Markdown or React** files to `src/pages` to create a **standalone page**:
 
@@ -10,7 +10,9 @@ Add **Markdown or React** files to `src/pages` to create a **standalone page**:
 - `src/pages/foo.md` → `localhost:3000/foo`
 - `src/pages/foo/bar.js` → `localhost:3000/foo/bar`
 
-## Create your first React Page
+## What is a Robot?
+
+A robot is a machine—especially one programmable by a computer— capable of carrying out a complex series of actions automatically.
 
 Create a file at `src/pages/my-react-page.js`:
 
