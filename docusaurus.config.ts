@@ -9,7 +9,7 @@ const config: Config = {
   tagline: 'Physical AI and Humanoid Robotics',
   favicon: 'img/favicon.ico',
   url: 'https://ai-book-livid.vercel.app/',
-  baseUrl: '/Physical-AI-and-Humanoid-Robotics-Textbook/',
+  baseUrl: './',
   organizationName: 'Ali Raza',
   projectName: 'Physical AI and Humanoid Robotics',
   onBrokenLinks: 'throw',
